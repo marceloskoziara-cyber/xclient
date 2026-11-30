@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "xclient",
+  "version": "${version}",
+  "name": "XClient",
+  "description": "Modularny klient z cheatami (singleplayer / wlasne serwery).",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.xclient.XClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.6", "java": ">=21", "fabric-api": "*" }
+}
